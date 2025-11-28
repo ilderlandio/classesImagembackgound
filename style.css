@@ -1,0 +1,48 @@
+/*body{
+	background-image: url("otica.png");
+	background-repeat: no-repeat;
+	background-position:center;
+	background-size: 100% 100%;
+	background-attachment: fixed;
+}*/
+div{
+	border: solid 1px blue;
+}
+#div3{
+	background: black;
+	color: white;
+}
+.circulo{
+	width: 300px;
+	height: 300px;
+	border-radius: 150px;
+	text-align: center;
+	background: white;
+}
+.parceiros{
+  background: darkgrey;
+  height: 33vh;
+  display: flex;
+}
+#parOtica,#parCartorio,#parAdvogado{
+
+}
+.parceiros > div {
+  
+}
+.parceiro{
+  width: 33vw;
+  height: 30vh;
+}
+#parOtica{
+	background-image: url("otica.png");
+	background-size: 100% 100%;
+	background-repeat: no-repeat;
+}
+span{
+	color: white;
+}
+
+.rodape{
+	border-top: 1px solid black;
+}
